@@ -4,7 +4,7 @@ SparkPosts (Spark) is a creator-intelligence app for Instagram, TikTok and YouTu
 
 ## Use it
 
-Add the plugin, connect Spark under Connectors, and sign in with your Spark account. You need an active Spark plan. Then ask, for example:
+Add the plugin, connect Spark under Connectors, and sign in with your Spark account. In the Claude desktop app, open Customize (or Plugins), then Connectors, and check that Spark is connected. In a chat, select +, then Connectors, and switch Spark on. You need an active Spark plan. Then ask, for example:
 
 - "Which of my posts beat my usual views last month, and what do they have in common?"
 - "What should I film next?"
@@ -14,7 +14,7 @@ The plugin includes three skills: reviewing your posts, planning your next video
 
 ## Data
 
-The plugin talks to one service, www.sparkposts.ai, and signs you in there. Claude can read your own Spark data: your profile and connected accounts, posts and stats, saved hooks, scripts, ideas and reports, and the creators you track. By default it only reads. If you turn on "Let assistants save to Spark" in Spark's Settings, Claude can also save hooks and ideas, plan your calendar and have Spark write scripts, which cost 4 credits each. It can't delete or publish anything, and the plugin stores nothing itself. Setup help is at https://www.sparkposts.ai/connect and the privacy policy is at https://www.sparkposts.ai/privacy.
+The plugin talks to one service, www.sparkposts.ai, and signs you in there. Claude can read your own Spark data: your profile and connected accounts, posts and stats, saved hooks, scripts, ideas and reports, and the creators you track. When you ask, Claude can also save hooks and ideas, plan your calendar and have Spark write scripts, which cost 4 credits each. To make it read-only, turn off "Let assistants save to Spark" in Spark's Settings. It can't delete or publish anything, and the plugin stores nothing itself. Setup help is at https://www.sparkposts.ai/connect and the privacy policy is at https://www.sparkposts.ai/privacy.
 
 ## Support
 
