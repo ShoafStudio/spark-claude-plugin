@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "spark": {
+      "type": "http",
+      "url": "https://www.sparkposts.ai/api/mcp"
+    }
+  }
+}

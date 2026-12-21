@@ -1,0 +1,15 @@
+{
+  "name": "sparkposts",
+  "displayName": "SparkPosts",
+  "version": "1.0.0",
+  "description": "Ask Claude about your posts, plan your next videos and study the creators you track, using the data in your Spark account. Claude saves to Spark only if you allow it.",
+  "author": {
+    "name": "SparkPosts",
+    "email": "admin@sparkposts.ai",
+    "url": "https://www.sparkposts.ai"
+  },
+  "homepage": "https://www.sparkposts.ai/connect",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.sparkposts.ai/privacy"
+}
