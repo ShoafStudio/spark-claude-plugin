@@ -1,7 +1,7 @@
 {
   "name": "sparkposts",
   "displayName": "SparkPosts",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Ask Claude about your posts, plan your next videos and study the creators you track, using the data in your Spark account. Claude saves to Spark only if you allow it.",
   "author": {
     "name": "SparkPosts",

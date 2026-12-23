@@ -14,7 +14,7 @@ The plugin includes three skills: reviewing your posts, planning your next video
 
 ## Data
 
-The plugin talks to one service, www.sparkposts.ai, and signs you in there. Claude can read your own Spark data: your profile and connected accounts, posts and stats, saved hooks, scripts, ideas and reports, and the creators you track. When you ask, Claude can also save hooks and ideas, plan your calendar and have Spark write scripts, which cost 4 credits each. To make it read-only, turn off "Let assistants save to Spark" in Spark's Settings. It can't delete or publish anything, and the plugin stores nothing itself. Setup help is at https://www.sparkposts.ai/connect and the privacy policy is at https://www.sparkposts.ai/privacy.
+The plugin talks to one service, www.sparkposts.ai, and signs you in there. Claude can read your own Spark data: your profile and connected accounts, posts and stats, saved hooks, scripts, ideas and reports, and the creators you track. When you ask, Claude can also save hooks and ideas, plan your calendar and have Spark write scripts, which cost Spark credits. Claude tells you the price first. To make it read-only, turn off "Let assistants save to Spark" in Spark's Settings. It can't delete or publish anything, and the plugin stores nothing itself. Setup help is at https://www.sparkposts.ai/connect and the privacy policy is at https://www.sparkposts.ai/privacy.
 
 ## Support
 

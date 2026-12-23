@@ -11,4 +11,4 @@ description: Plan what the user should film or post next, and write hooks or scr
 
 Some of these tools need Spark's Pro plan. If one is refused, carry on with the rest and mention what was unavailable once. When the user wants to keep something, save it with `save_hook`, `save_idea` or `add_calendar_item`. Save only what they approved. If saving is turned off or those tools are missing, say so and leave the text for them to copy.
 
-Write scripts yourself by default. `write_script` has Spark write one for 4 credits, so use it only when the user asks for that and knows the cost.
+Write scripts yourself by default. `write_script` has Spark write one and spends the user's Spark credits, so use it only when they ask for that, and say the price in the tool's description first.
