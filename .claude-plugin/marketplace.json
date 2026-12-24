@@ -1,0 +1,8 @@
+{
+  "name": "sparkposts",
+  "owner": { "name": "SparkPosts", "email": "admin@sparkposts.ai" },
+  "description": "Make, edit and post videos with Claude and your Spark account.",
+  "plugins": [
+    { "name": "sparkposts", "source": "./", "description": "Make and post videos without leaving Claude." }
+  ]
+}

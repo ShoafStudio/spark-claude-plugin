@@ -2,9 +2,19 @@
 
 SparkPosts (Spark) is a creator-intelligence app for Instagram, TikTok and YouTube. This plugin connects Claude to your Spark account. You can go from a trending video to your own finished post without opening Spark, and Claude's advice comes from your real numbers and the creators you follow.
 
+## Install
+
+In Claude Code, type:
+
+```
+/plugin install sparkposts --marketplace ShoafStudio/spark-claude-plugin
+```
+
+Then type `/mcp`, choose Spark and sign in with your Spark account.
+
 ## Use it
 
-Add the plugin, connect Spark under Connectors, and sign in with your Spark account. In the Claude desktop app, open Customize (or Plugins), then Connectors, and check that Spark is connected. In a chat, select +, then Connectors, and switch Spark on. You need an active Spark plan. Then ask, for example:
+With the plugin added, connect Spark under Connectors, and sign in with your Spark account. In the Claude desktop app, open Customize (or Plugins), then Connectors, and check that Spark is connected. In a chat, select +, then Connectors, and switch Spark on. You need an active Spark plan. Then ask, for example:
 
 - "What is breaking out for the creators I follow? Show me the links."
 - "I want to recreate the second one."
