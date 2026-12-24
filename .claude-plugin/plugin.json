@@ -1,8 +1,8 @@
 {
   "name": "sparkposts",
   "displayName": "SparkPosts",
-  "version": "2.0.0",
-  "description": "Make videos with Claude as your editor. Find a video that works, film your own version, and Claude cuts it, adds text and color, and changes what you ask. It also reviews your posts, plans your next videos and studies the creators you track, using the data in your Spark account. Claude saves to Spark only if you allow it.",
+  "version": "2.1.0",
+  "description": "Make and post videos without leaving Claude. Find a video that works, have Spark break it down, film your own version, and Claude cuts it, adds text and color, and changes what you ask. When you say yes, it posts or schedules the video. It also reviews your posts, plans your next videos and studies the creators you track. Claude saves to Spark only if you allow it, and posts only if you turn that on.",
   "author": {
     "name": "SparkPosts",
     "email": "admin@sparkposts.ai",
